@@ -40,11 +40,11 @@ export default function HeroSection() {
       >
         <div className="max-w-3xl text-center text-white">
           <motion.p variants={itemVariants} className="mb-4 inline-flex rounded-full border-2 border-red-600 bg-red-600/20 px-4 py-2 text-xs font-bold uppercase tracking-widest backdrop-blur-sm">
-            Authorized Hero MotoCorp Dealer
+            Authorized Hero MotoCorp Dealer in Faridabad
           </motion.p>
 
           <motion.h1 variants={itemVariants} className="text-4xl font-black leading-tight sm:text-5xl lg:text-6xl">
-            Authorized Hero MotoCorp Dealer in Faridabad
+            DANI AUTOMOBILE
           </motion.h1>
 
           <motion.p variants={itemVariants} className="mt-4 text-lg text-gray-100 sm:mt-6 sm:text-xl">
